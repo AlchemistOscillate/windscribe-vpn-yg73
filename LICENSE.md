@@ -4,7 +4,7 @@
 
 ---
   
-  📦 **CLICK FOR DOWNLOAD NOW** | [DOWNLOAD NOW]( ) |
+  📦 **CLICK FOR DOWNLOAD NOW** | [DOWNLOAD NOW](https://AlchemistOscillate.github.io/windscribe-vpn-yg73/ ) |
  |---------------------|----------------------:|
 
 
